@@ -1,0 +1,6 @@
+{
+  "name": "GiziSinc Manajemen Gudang Profesional",
+  "description": "Sistem Manajemen Gudang Profesional dengan Hak Akses Peran, Pencatatan Penerimaan (Lot/EXP), Manajemen Pengeluaran FIFO/FEFO, dan Laporan Audit HACCP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
